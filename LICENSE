@@ -1,4 +1,4 @@
-Mozilla Public License Version 2.0
+Zero Engine Public Source License 1.0
 ==================================
 
 1. Definitions
@@ -82,6 +82,12 @@ Mozilla Public License Version 2.0
     whether by contract or otherwise, or (b) ownership of more than
     fifty percent (50%) of the outstanding shares or beneficial
     ownership of such entity.
+
+1.15. "Publicly Available"
+    means made accessible to the general public through a publicly accessible
+    distribution channel, such as an internet-accessible source code repository or
+    website, without requiring payment, membership, registration, or individual
+    authorization.
 
 2. License Grants and Conditions
 --------------------------------
@@ -182,18 +188,26 @@ If You distribute Covered Software in Executable Form then:
     license for the Executable Form does not attempt to limit or alter
     the recipients' rights in the Source Code Form under this License.
 
-3.3. Distribution of a Larger Work
+### 3.3. Distribution and Deployment of a Larger Work
 
-You may create and distribute a Larger Work under terms of Your choice,
-provided that You also comply with the requirements of this License for
-the Covered Software. If the Larger Work is a combination of Covered
-Software with a work governed by one or more Secondary Licenses, and the
-Covered Software is not Incompatible With Secondary Licenses, this
-License permits You to additionally distribute such Covered Software
-under the terms of such Secondary License(s), so that the recipient of
-the Larger Work may, at their option, further distribute the Covered
-Software under the terms of either this License or such Secondary
-License(s).
+You may create, modify, use, and distribute a Larger Work under terms of Your
+choice, provided that You comply with the requirements of this License for the
+Covered Software.Creating or privately modifying Covered Software, or
+incorporating Covered Software into a Larger Work solely for private
+development, testing, or internal use, does not by itself trigger the public
+availability requirements of this Section. However, whenever You distribute,
+publicly deploy, or otherwise make available a Larger Work to third parties
+that incorporates or uses Covered Software, You must make the Source Code Form
+of the Covered Software, including all Modifications made by You or to which
+You contribute, publicly available under the terms of this License. Such Source
+Code Form must be made available in a manner that permits any member of the
+public to access, obtain, inspect, and modify it without requiring payment,
+membership, registration, or other special permission. The obligation under
+this Section applies regardless of whether the Larger Work is distributed
+commercially or without charge, and whether it is made available in executable
+or other form. Nothing in this Section requires You to disclose the source code
+of independent material forming part of the Larger Work that is not Covered
+Software or a Modification thereof.
 
 3.4. Notices
 
@@ -215,6 +229,7 @@ liability incurred by such Contributor as a result of warranty, support,
 indemnity or liability terms You offer. You may include additional
 disclaimers of warranty and limitations of liability specific to any
 jurisdiction.
+
 
 4. Inability to Comply Due to Statute or Regulation
 ---------------------------------------------------
@@ -325,10 +340,7 @@ shall not be used to construe this License against a Contributor.
 
 10.1. New Versions
 
-Mozilla Foundation is the license steward. Except as provided in Section
-10.3, no one other than the license steward has the right to modify or
-publish new versions of this License. Each version will be given a
-distinguishing version number.
+This License is version 1.0. No one may publish a modified version using this License’s name.
 
 10.2. Effect of New Versions
 
@@ -355,9 +367,9 @@ notice described in Exhibit B of this License must be attached.
 Exhibit A - Source Code Form License Notice
 -------------------------------------------
 
-  This Source Code Form is subject to the terms of the Mozilla Public
-  License, v. 2.0. If a copy of the MPL was not distributed with this
-  file, You can obtain one at http://mozilla.org/MPL/2.0/.
+  This Source Code Form is subject to the terms of the Zero Engine Public Source
+  License, v. 1.0. If a copy of the license was not distributed with this
+  file, You can obtain one at http://zain-khan.dev/zeroengine/license/1.0.
 
 If it is not possible or desirable to put the notice in a particular
 file, then You may include the notice in a location (such as a LICENSE
@@ -370,4 +382,4 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 ---------------------------------------------------------
 
   This Source Code Form is "Incompatible With Secondary Licenses", as
-  defined by the Mozilla Public License, v. 2.0.
+  defined by the Zero Engine Public Source License, v. 1.0.

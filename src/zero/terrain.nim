@@ -1,6 +1,6 @@
-# This Source Code Form is subject to the terms of the Mozilla Public
-# License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+# This Source Code Form is subject to the terms of the Zero Engine Public Source
+# License, v. 1.0. If a copy of the license was not distributed with this
+# file, You can obtain one at https://zain-khan.dev/zeroengine/license/1.0/.
 
 import std/[math, strutils]
 
