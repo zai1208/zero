@@ -188,7 +188,7 @@ If You distribute Covered Software in Executable Form then:
     license for the Executable Form does not attempt to limit or alter
     the recipients' rights in the Source Code Form under this License.
 
-### 3.3. Distribution and Deployment of a Larger Work
+3.3. Distribution and Deployment of a Larger Work
 
 You may create, modify, use, and distribute a Larger Work under terms of Your
 choice, provided that You comply with the requirements of this License for the
@@ -369,7 +369,7 @@ Exhibit A - Source Code Form License Notice
 
   This Source Code Form is subject to the terms of the Zero Engine Public Source
   License, v. 1.0. If a copy of the license was not distributed with this
-  file, You can obtain one at http://zain-khan.dev/zeroengine/license/1.0.
+  file, You can obtain one at https://zain-khan.dev/zeroengine/license/1.0.
 
 If it is not possible or desirable to put the notice in a particular
 file, then You may include the notice in a location (such as a LICENSE
