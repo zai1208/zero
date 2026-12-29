@@ -3,7 +3,7 @@
 version       = "0.1.0"
 author        = "zai1208"
 description   = "Procedural 3D and synthesized audio game engine in Nim"
-license       = "Custom"
+license       = "LicenseRef-ZEPSL-1.1"
 srcDir        = "src"
 
 # Dependencies
