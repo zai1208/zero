@@ -3,7 +3,7 @@
 version       = "0.1.0"
 author        = "zai1208"
 description   = "Procedural 3D and synthesized audio game engine in Nim"
-license       = "MPL-2.0"
+license       = "Custom"
 srcDir        = "src"
 
 # Dependencies
